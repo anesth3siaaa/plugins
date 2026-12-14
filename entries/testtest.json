@@ -1,0 +1,12 @@
+{
+    "id": "testtest",
+    "name": "test",
+    "author": "test",
+    "description": "test",
+    "version": "6.9.0",
+    "license": "MIT",
+    "homepage": "https://github.com/musica-org/plugins/tree/master/plugins/testtest",
+    "musica": "0.3.0",
+    "api": 1,
+    "permissions": []
+}
