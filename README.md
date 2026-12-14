@@ -25,7 +25,7 @@ install it by hand.
    [The entry](#the-entry)).
 3. Check it: `python3 tools/check.py entries/<id>.json` (Python 3.9+,
    nothing to install).
-4. Open a pull request. CI runs the same check; then someone reviews it.
+4. Open a pull request. CI runs the same check; then someone reviews it. We usually review on weekends or on holiday weekdays.
 
 **Updating** is the same: publish a new release, then a pull request
 changing `version`, `download` and `sha256`. **Removing** your plugin: a pull
